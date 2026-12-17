@@ -79,7 +79,7 @@ $plan ? (plan tests => $plan) : (plan skip_all => "no tests to run");
     foreach my $file ( @scripts ) {
       my $script = $file;
       $script =~ s!.*/!!;
-      script_compiles( $file, "$script script compiles" );
+      script_compiles( File::Spec->abs2rel($file), "$script script compiles" );
     }
   }
   BAIL_OUT("Compilation failures") if !Test::More->builder->is_passing;
