@@ -31,7 +31,7 @@ my $cv = AnyEvent->condvar;
 
 $cv->begin;
 $url->retrieve_url_async(
-  'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Hal_9000_Panel.svg/440px-Hal_9000_Panel.svg.png',
+  'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hal_9000_Panel.svg/500px-Hal_9000_Panel.svg.png',
   sub {
     my ($title) = @_;
     ok( $title, 'Retrieve URL' );
